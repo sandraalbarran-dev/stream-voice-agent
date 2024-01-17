@@ -52,6 +52,6 @@ Point your browser to: http: and you should see:
 
 ## Walkthrough
 
-This is a larger app adn there is no code walkthrough, but the code is heavily commented.
+This is a larger app and there is no code walkthrough, but the code is commented.
 
 The mechanism used to handle interruptions is described in the Cookbook in [Interruptions](https://voice-stream.readthedocs.io/en/latest/cookbook/interruptions.html). 
