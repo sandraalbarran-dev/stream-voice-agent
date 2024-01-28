@@ -179,7 +179,8 @@
 
     async function sendChatMessage() {
         if (messagesWebsocket == null) {
-            await initializeMessagesWebsocket();
+            const uuid = generateUUID();
+            await initializeMessagesWebsocket(uuid);
         }
         var input = document.getElementById("messageText")
         console.log("Sending message: ", input.value)
@@ -188,7 +189,7 @@
     }
 
     let isWebsocketReady = false;
-    async function initializeMessagesWebsocket(id = "chat") {
+    async function initializeMessagesWebsocket(id) {
         const wsUrl = `${protocol}//${host}/chat/${id}`;
         messagesWebsocket = new WebSocket(wsUrl);
         messagesWebsocket.onmessage = function(event) {
